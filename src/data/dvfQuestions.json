@@ -1,0 +1,116 @@
+{
+  "desirability": [
+    {
+      "id": "d1",
+      "question": "1. How acute is the customer pain/problem?",
+      "weight": 1.5,
+      "scoreOptions": [
+        { "value": 1, "label": "Low - Minor inconvenience" },
+        { "value": 2, "label": "Below Average - Somewhat noticeable" },
+        { "value": 3, "label": "Medium - Moderate pain point" },
+        { "value": 4, "label": "High - Significant problem" },
+        { "value": 5, "label": "Critical - Urgent need" }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "2. Is there validated market demand (data/requests)?",
+      "weight": 1.5,
+      "scoreOptions": [
+        { "value": 1, "label": "Low - No data or minimal interest" },
+        { "value": 2, "label": "Below Average - Some anecdotal evidence" },
+        { "value": 3, "label": "Medium - Moderate requests/data" },
+        { "value": 4, "label": "High - Strong evidence of demand" },
+        { "value": 5, "label": "Very High - Overwhelming demand/data" }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "3. Does this offer a unique competitive advantage?",
+      "weight": 1.5,
+      "scoreOptions": [
+        { "value": 1, "label": "Low - No differentiation" },
+        { "value": 2, "label": "Below Average - Minor advantage" },
+        { "value": 3, "label": "Medium - Some competitive edge" },
+        { "value": 4, "label": "High - Significant advantage" },
+        { "value": 5, "label": "Very High - Unique market position" }
+      ]
+    }
+  ],
+  "viability": [
+    {
+      "id": "v1",
+      "question": "4. What is the revenue potential or cost saving?",
+      "weight": 1.2,
+      "scoreOptions": [
+        { "value": 1, "label": "Low - Minimal impact" },
+        { "value": 2, "label": "Below Average - Small benefit" },
+        { "value": 3, "label": "Medium - Moderate value" },
+        { "value": 4, "label": "High - Significant value" },
+        { "value": 5, "label": "Very High - Major impact" }
+      ]
+    },
+    {
+      "id": "v2",
+      "question": "5. Is this a long-term strategic asset?",
+      "weight": 1.2,
+      "scoreOptions": [
+        { "value": 1, "label": "Low - Short-term fix only" },
+        { "value": 2, "label": "Below Average - Limited longevity" },
+        { "value": 3, "label": "Medium - Moderate strategic value" },
+        { "value": 4, "label": "High - Strong strategic asset" },
+        { "value": 5, "label": "Very High - Long-term competitive advantage" }
+      ]
+    },
+    {
+      "id": "v3",
+      "question": "6. Does this align with our current business model?",
+      "weight": 1.2,
+      "scoreOptions": [
+        { "value": 1, "label": "Low - Misaligned or conflicts" },
+        { "value": 2, "label": "Below Average - Some misalignment" },
+        { "value": 3, "label": "Medium - Generally aligned" },
+        { "value": 4, "label": "High - Well aligned" },
+        { "value": 5, "label": "Very High - Perfectly aligned" }
+      ]
+    }
+  ],
+  "feasibility": [
+    {
+      "id": "f1",
+      "question": "7. Do we have the technical capability today?",
+      "weight": 1.0,
+      "scoreOptions": [
+        { "value": 1, "label": "Unknown - Requires technology we don't own" },
+        { "value": 2, "label": "Stretch - Needs training/research" },
+        { "value": 3, "label": "Manageable - Standard project risks" },
+        { "value": 4, "label": "Core Competency - Standard tech stack" },
+        { "value": 5, "label": "Clear Path - Shovel-ready, no dependencies" }
+      ]
+    },
+    {
+      "id": "f2",
+      "question": "8. Can we support this operationally?",
+      "weight": 1.0,
+      "scoreOptions": [
+        { "value": 1, "label": "Heavy Lift - Requires new departments/training" },
+        { "value": 2, "label": "Below Average - Significant operational changes" },
+        { "value": 3, "label": "Manageable - Standard enablement needed" },
+        { "value": 4, "label": "High - Minimal operational impact" },
+        { "value": 5, "label": "Self-Serve - Automated, zero change management" }
+      ]
+    },
+    {
+      "id": "f3",
+      "question": "9. Is the delivery path clear (low risk)?",
+      "weight": 1.0,
+      "scoreOptions": [
+        { "value": 1, "label": "High Risk - Depends on 3rd parties/vague requirements" },
+        { "value": 2, "label": "Below Average - Some uncertainty" },
+        { "value": 3, "label": "Moderate Risk - Standard project risks" },
+        { "value": 4, "label": "Low Risk - Clear requirements" },
+        { "value": 5, "label": "Clear Path - Requirements locked, no dependencies" }
+      ]
+    }
+  ]
+}

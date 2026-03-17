@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  /* UniFirst Brand Colors */
+  --color-primary-50: #e6f9f5;
+  --color-primary-100: #b3f0e6;
+  --color-primary-200: #80e7d7;
+  --color-primary-300: #4dddc8;
+  --color-primary-400: #1ad4b9;
+  --color-primary-500: #00b194; /* UniFirst 339 - Primary */
+  --color-primary-600: #007161; /* Deep Green */
+  --color-primary-700: #007672; /* Teal */
+  --color-primary-800: #005040;
+  --color-primary-900: #003024;
+  --color-primary-950: #001a15;
+  
+  /* UniFirst Secondary Colors */
+  --color-secondary-500: #63666A; /* Cool Gray 10 */
+  --color-secondary-400: #97999B; /* Slate Gray / Cool Gray 7 */
+  --color-secondary-300: #A7ACA2; /* Warm Gray */
+  --color-secondary-200: #D9D9D6; /* Light Gray */
+  
+  /* UniFirst Accent Colors */
+  --color-accent-teal: #007672;
+  --color-accent-deep-green: #007161;
+  --color-accent-olive: #A8AD00;
+  --color-accent-lime: #CEDC00;
+  --color-accent-orange: #DAAA00;
+  --color-accent-yellow: #FFB81C;
+  --color-accent-crimson: #3F2021;
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  }
+  
+  /* UniFirst Typography */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-weight: 600;
+    color: #63666A; /* Cool Gray 10 */
+  }
+  
+  /* Corporate intranet styling */
+  .corporate-header {
+    background-color: #00B194;
+    color: white;
+  }
+  
+  .corporate-card {
+    background-color: white;
+    border: 1px solid #D9D9D6;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .corporate-button-primary {
+    background-color: #00B194;
+    color: white;
+  }
+  
+  .corporate-button-primary:hover {
+    background-color: #007161;
+  }
+  
+  .corporate-text-secondary {
+    color: #63666A;
+  }
+  
+  .corporate-border {
+    border-color: #D9D9D6;
+  }
+}
+

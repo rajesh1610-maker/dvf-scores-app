@@ -1,0 +1,135 @@
+[
+  {
+    "field": "Idea Name",
+    "input": "[Enter Name]",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "Submitted By",
+    "input": "[Enter Name/Dept]",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "Proposed Value Stream",
+    "input": "[Select from list]",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "Linked OKR",
+    "input": "[Enter OKR ID]",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "Strategic Criteria",
+    "input": "Answer (Yes/No)",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "Does this map to a current Strategic Theme?",
+    "input": "Yes",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "Does this impact a verified Key Result?",
+    "input": "Yes",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "GATE STATUS",
+    "input": "PROCEED",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "DVF Scoring Section",
+    "input": "",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "Category",
+    "input": "Question",
+    "col3": "Score (1-5)",
+    "col4": "Weight",
+    "col5": "Weighted Score"
+  },
+  {
+    "field": "DESIRABILITY",
+    "input": "1. How acute is the customer pain/problem?",
+    "col3": 3,
+    "col4": 1.5,
+    "col5": 4.5
+  },
+  {
+    "field": "VIABILITY",
+    "input": "4. What is the revenue potential or cost saving?",
+    "col3": 3,
+    "col4": 1.2,
+    "col5": 3.5999999999999996
+  },
+  {
+    "field": "FEASIBILITY",
+    "input": "7. Do we have the technical capability today?",
+    "col3": 4,
+    "col4": 1,
+    "col5": 4
+  },
+  {
+    "field": "RESULT",
+    "input": "",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "Metric",
+    "input": "Value / Formula",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "Total Priority Index (PI)",
+    "input": 41.4,
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "D+V Score Only",
+    "input": 26.4,
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "Feasibility Score Only",
+    "input": 15,
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  },
+  {
+    "field": "FINAL DECISION",
+    "input": "APPROVED: Launch Product/Feature",
+    "col3": "",
+    "col4": "",
+    "col5": ""
+  }
+]
